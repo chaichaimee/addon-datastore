@@ -1,0 +1,35 @@
+{
+	"addonId": "ThaiOCRPerfectMaker",
+	"displayName": "ThaiOCRPerfectMaker",
+	"URL": "https://github.com/chaichaimee/ThaiOCRPerfectMaker/releases/download/2026.12.0/ThaiOCRPerfectMaker-v2026.12.0.nvda-addon",
+	"description": "Read Thai text from PDF and image files, save it as a text or Word file, check the spelling, and cut PDF pages, Resume OCR, all from one shortcut.\n\nHot Keys:\nALT+Windows+O\nSingle Tap : Converts the selected PDF or image file to a text or Word file with Thai OCR, or checks the spelling of the selected text or Word file\nDouble Tap : ThaiOCRPerfect Maker settings\nTriple Tap : PDF Cutter",
+	"sha256": "4a397db075c4179f4390cfff41c7968319d80c24a9167b321db126dfcec98215",
+	"addonVersionName": "2026.12.0",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 12,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Chai Chaimee <chaicm75@gmail.com>",
+	"sourceURL": "https://github.com/chaichaimee/ThaiOCRPerfectMaker",
+	"license": "GPL v3",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-3.0.html",
+	"translations": [
+		{
+			"language": "en",
+			"displayName": "ThaiOCRPerfectMaker",
+			"description": "Read Thai text from PDF and image files, save it as a text or Word file, check the spelling, and cut PDF pages, Resume OCR, all from one shortcut.\n\nHot Keys:\nALT+Windows+O\nSingle Tap : Converts the selected PDF or image file to a text or Word file with Thai OCR, or checks the spelling of the selected text or Word file\nDouble Tap : ThaiOCRPerfect Maker settings\nTriple Tap : PDF Cutter"
+		}
+	]
+}
